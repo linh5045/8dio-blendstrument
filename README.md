@@ -66,3 +66,4 @@ Yes. Any layer can hold either source type, and the Blend fader sets the balance
 8dio and Blendstrument are trademarks of their respective owners. Windows is a trademark of Microsoft Corporation. Feature names and shortcut assignments may change between releases.
 
 <!-- m:aeb38c820e -->
+
